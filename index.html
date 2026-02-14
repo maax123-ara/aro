@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>San Valentín</title>
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+
+    body{
+      height:100vh;
+      overflow:hidden;
+      font-family: Arial, sans-serif;
+      background: radial-gradient(circle at top, #1c2f7a, #05060f 75%);
+      color:white;
+      position:relative;
+    }
+
+    /* Estrellas */
+    .stars{
+      position:absolute;
+      inset:0;
+      background-image:
+        radial-gradient(2px 2px at 10% 20%, #fff, transparent),
+        radial-gradient(1px 1px at 30% 70%, #fff, transparent),
+        radial-gradient(2px 2px at 80% 30%, #fff, transparent),
+        radial-gradient(1px 1px at 60% 50%, #fff, transparent),
+        radial-gradient(2px 2px at 90% 80%, #fff, transparent),
+        radial-gradient(1px 1px at 40% 10%, #fff, transparent),
+        radial-gradient(2px 2px at 15% 85%, #fff, transparent),
+        radial-gradient(1px 1px at 75% 60%, #fff, transparent),
+        radial-gradient(1px 1px at 55% 25%, #fff, transparent),
+        radial-gradient(2px 2px at 25% 35%, #fff, transparent);
+      opacity:0.85;
+      z-index:0;
+    }
+
+    /* Luna */
+    .moon{
+      position:absolute;
+      top:35px;
+      right:45px;
+      width:90px;
+      height:90px;
+      border-radius:50%;
+      background: radial-gradient(circle at 30% 30%, #fff, #d6d6ff);
+      box-shadow: 0 0 50px rgba(255,255,255,0.35);
+      z-index:1;
+    }
+
+    /* Contenido centrado */
+    .center{
+      position:absolute;
+      top:50%;
+      left:50%;
+      transform:translate(-50%, -50%);
+      text-align:center;
+      z-index:5;
+      width:92%;
+      max-width:700px;
+      padding
